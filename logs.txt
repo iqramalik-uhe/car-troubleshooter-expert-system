@@ -1,0 +1,6 @@
+Symptom: brake failure | Diagnosis: Unknown issue, consult mechanic
+Symptom: strange noise | Diagnosis: Unknown issue, consult mechanic
+Symptom: other | Diagnosis: Unknown issue, consult mechanic
+[2025-09-06 00:01:56] Symptom: Car pulling to one side | Details: N/A | Diagnosis: Wheel alignment or uneven tire pressure. Check tire pressures and alignment.
+[2025-09-06 00:02:30] Symptom: Brake failure | Details: when i fast drive car brakes fail. | Diagnosis: Check brake fluid, brake pads, and hydraulic system for leaks.
+[2025-09-06 00:02:41] Symptom: Smoke from exhaust | Details: when i fast drive car brakes fail. | Diagnosis: White smoke: coolant leak / blown head gasket. Blue: oil burning. Get engine checked.
